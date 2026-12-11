@@ -11,7 +11,7 @@ Los cambios a partes comunes (textos, ponentes, diseño) van en `completa` y se 
 - Nombre: Días de Topología No Conmutativa (primera edición)
 - Subtítulo: Un puente entre el análisis funcional y la dinámica
 - Fechas: lunes 11 y martes 12 de enero de 2027
-- Sede: Salón Graciela Salicrup, Instituto de Matemáticas, UNAM, Ciudad Universitaria
+- Sede: Auditorio Alfonso Nápoles Gándara, Instituto de Matemáticas, UNAM, Ciudad Universitaria
 - Organizadores: Jorge Castillejos, Felipe García Ramos, Francisco Torres Ayala
 - Cupo: 20 personas, asistencia gratuita; registro cierra el martes 5 de enero de 2027
 - El registro lo gestiona Fernando (técnico de la Unidad) por protocolo del IM-UNAM:
