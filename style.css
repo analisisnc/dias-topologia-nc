@@ -131,6 +131,20 @@ h3 {
   color: var(--muted);
   font-size: 0.95rem;
 }
+/* Etiqueta para avisar del cambio de sede */
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+  white-space: nowrap;
+}
 
 /* Programa */
 .days {
